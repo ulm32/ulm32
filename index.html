@@ -1,10 +1,85 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <title>Bonjour</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bonjour – ULM</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(#dff3ff, #ffffff);
+      font-family: Arial, sans-serif;
+      color: #17324d;
+    }
+    main { text-align: center; padding: 2rem; }
+    h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); margin: 0 0 1rem; }
+    svg { width: min(900px, 92vw); height: auto; }
+  </style>
 </head>
 <body>
+  <main>
     <h1>Bonjour !</h1>
+    <svg viewBox="0 0 900 440" role="img" aria-label="Dessin d'un ULM multiaxe en vol">
+      <!-- Soleil et nuages -->
+      <circle cx="745" cy="82" r="38" fill="#ffd66b"/>
+      <g fill="#fff" opacity=".9">
+        <ellipse cx="145" cy="110" rx="62" ry="17"/>
+        <ellipse cx="115" cy="99" rx="29" ry="23"/>
+        <ellipse cx="154" cy="92" rx="34" ry="28"/>
+        <ellipse cx="805" cy="225" rx="54" ry="14"/>
+        <ellipse cx="780" cy="216" rx="27" ry="20"/>
+      </g>
+      <!-- ULM multiaxe : aile haute, haubans et fuselage -->
+      <g stroke="#18354d" stroke-linejoin="round" stroke-linecap="round">
+        <!-- aile -->
+        <path d="M170 166 Q430 126 735 154 L765 171 Q452 155 170 184 Z"
+              fill="#f3f6f8" stroke-width="4"/>
+        <path d="M185 174 Q455 145 748 163" fill="none" stroke="#9bb5c7" stroke-width="2"/>
+        <!-- dérive et empennage -->
+        <path d="M270 246 L225 205 L250 200 L320 244 Z" fill="#e84f45" stroke-width="3"/>
+        <path d="M235 205 L184 194 L174 203 L229 218 Z" fill="#f3f6f8" stroke-width="3"/>
+        <!-- fuselage -->
+        <path d="M230 235 Q370 214 520 221 L650 241 Q675 247 650 256
+                 L515 269 L300 267 Q250 263 230 250 Z"
+              fill="#e84f45" stroke-width="4"/>
+        <!-- nez -->
+        <path d="M630 239 Q688 239 716 252 Q685 265 642 257 Z"
+              fill="#d9e7ef" stroke-width="3"/>
+        <!-- cockpit -->
+        <path d="M395 224 Q421 181 475 184 Q512 186 532 225 Z"
+              fill="#9ed9ef" stroke-width="4"/>
+        <path d="M415 220 Q438 193 469 193 Q492 194 506 222 Z"
+              fill="#d9f4ff" stroke="none"/>
+        <!-- haubans -->
+        <path d="M365 220 L425 166 M520 224 L570 164" fill="none" stroke-width="4"/>
+        <path d="M425 166 L520 224" fill="none" stroke="#71899b" stroke-width="2"/>
+        <!-- train tricycle -->
+        <path d="M340 265 L323 315 M590 262 L610 311 M640 258 L657 300"
+              fill="none" stroke-width="6"/>
+        <g fill="#273746" stroke-width="3">
+          <circle cx="316" cy="321" r="15"/>
+          <circle cx="615" cy="318" r="15"/>
+          <circle cx="662" cy="307" r="12"/>
+        </g>
+        <g fill="#dce8ee" stroke="none">
+          <circle cx="316" cy="321" r="5"/>
+          <circle cx="615" cy="318" r="5"/>
+          <circle cx="662" cy="307" r="4"/>
+        </g>
+        <!-- moteur et hélice -->
+        <path d="M690 246 L715 246" stroke-width="8"/>
+        <path d="M720 208 Q733 248 720 289" fill="none" stroke="#34495e" stroke-width="7"/>
+        <path d="M720 208 Q706 248 720 289" fill="none" stroke="#34495e" stroke-width="3"/>
+        <!-- détails -->
+        <path d="M280 248 L360 248 M540 247 L620 247" fill="none" stroke="#ffb5a9" stroke-width="3"/>
+      </g>
+      <text x="450" y="390" text-anchor="middle" fill="#547086"
+            font-size="18" font-family="Arial, sans-serif">Bon vol !</text>
+    </svg>
+  </main>
 </body>
 </html>
